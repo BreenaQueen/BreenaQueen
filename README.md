@@ -11,7 +11,7 @@
   <h3 align="center">🤖 Meet My AI Assistant</h3>
 
 <p align="center">
-  <img src="./ai-assistant.gif" width="350" alt="Animated AI Assistant" />
+  <img src="./ai-assistants.gif" width="350" alt="Animated AI Assistant" />
 </p>
 </p>
 
