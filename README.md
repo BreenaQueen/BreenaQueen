@@ -3,9 +3,7 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi%2C+Welcome+to+my+GitHub+Profile!" />
 </p>
-<p align="center">
-  <img src="./blue_purple_particles.gif" width="100%" />
-</p>
+
 <h3 align="center">AI & Data Science Graduate | Python Developer | Generative AI Enthusiast</h3>
 
 <p align="center">
