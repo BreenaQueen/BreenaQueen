@@ -1,5 +1,3 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:8B5CF6,100:06B6D4&height=180&section=header&text=Breena%20Queen&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
-
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&duration=2500&pause=1000&color=8B5CF6&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Breena+Queen!;AI+%26+Data+Science+Graduate;Python+Developer;Generative+AI+Enthusiast;Building+Intelligent+AI+Applications" />
@@ -10,6 +8,11 @@
 
 <p align="center">
   Passionate about building intelligent applications and solving real-world problems with AI.
+  <h3 align="center">🤖 Meet My AI Assistant</h3>
+
+<p align="center">
+  <img src="./ai-assistant.gif" width="350" alt="Animated AI Assistant" />
+</p>
 </p>
 
 ---
@@ -28,7 +31,9 @@
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,java,mysql,html,css,flutter,dart,firebase,git,github,vscode" />
 </p>
-
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=BreenaQueen&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge" />
+</p>
 
 ### 🚀 Featured Project
 
