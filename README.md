@@ -17,15 +17,13 @@
 - 🌱 Currently exploring RAG, LangChain and Machine Learning.
 - 🏆 Department Topper – 2023–2024.
 
-### 🛠️ Technical Skills
 
-- **Languages:** Python, Java, SQL
-- **AI & ML:** Generative AI, Machine Learning, LLMs
-- **Frameworks:** LangChain, OpenAI API
-- **Vector Database:** ChromaDB
-- **Web:** HTML, CSS
-- **Tools:** Git, GitHub, Power BI
-- **App Development:** Flutter, Dart, Firebase
+<h3 align="left">💻 Tech Stack</h3>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,mysql,html,css,flutter,dart,firebase,git,github,vscode" />
+</p>
+
 
 ### 🚀 Featured Project
 
