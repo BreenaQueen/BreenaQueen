@@ -2,7 +2,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:8B5CF6,100:06B6D4&height=180&section=header&text=Breena%20Queen&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Breena+Queen!" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Welcome to my GitHub Profile! 👋" />
 </p>
 
 <h3 align="center">AI & Data Science Graduate | Python Developer | Generative AI Enthusiast</h3>
